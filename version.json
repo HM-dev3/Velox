@@ -1,0 +1,13 @@
+{
+  "android_download_url": "https://github.com/HM-dev3/velox/releases/latest",
+  "app": "velox",
+  "deadline_utc": "2026-12-10T05:14:29Z",
+  "grace_days": 7,
+  "latest_build": 11701,
+  "latest_version": "1.0.0",
+  "notes_en": "Performance and stability improvements.",
+  "notes_fa_af": "بهبود سرعت و پایداری برنامه.",
+  "release_page_url": "https://github.com/HM-dev3/velox/releases/latest",
+  "release_utc": "2026-12-03T05:14:29Z",
+  "windows_download_url": "https://github.com/HM-dev3/velox/releases/latest"
+}
