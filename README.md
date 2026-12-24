@@ -29,9 +29,9 @@
 
 | Platform | File | Notes |
 |---|---|---|
-| **Android** | [`Velox-v1.0.2-universal.apk`](https://github.com/HM-dev3/Velox/releases/latest/download/Velox-v1.0.2-universal.apk) | **Recommended.** One APK for every Android 7.0+ device (ARM64 + ARMv7). |
-| **Android** | [`Velox-v1.0.2-arm64-v8a.apk`](https://github.com/HM-dev3/Velox/releases/latest/download/Velox-v1.0.2-arm64-v8a.apk) | 64-bit ARM devices (smaller download). |
-| **Android** | [`Velox-v1.0.2-armeabi-v7a.apk`](https://github.com/HM-dev3/Velox/releases/latest/download/Velox-v1.0.2-armeabi-v7a.apk) | 32-bit ARM devices. |
+| **Android** | [`Velox-v1.0.3-universal.apk`](https://github.com/HM-dev3/Velox/releases/latest/download/Velox-v1.0.3-universal.apk) | **Recommended.** One APK for every Android 7.0+ device (ARM64 + ARMv7). |
+| **Android** | [`Velox-v1.0.3-arm64-v8a.apk`](https://github.com/HM-dev3/Velox/releases/latest/download/Velox-v1.0.3-arm64-v8a.apk) | 64-bit ARM devices (smaller download). |
+| **Android** | [`Velox-v1.0.3-armeabi-v7a.apk`](https://github.com/HM-dev3/Velox/releases/latest/download/Velox-v1.0.3-armeabi-v7a.apk) | 32-bit ARM devices. |
 | **Windows** | [`Velox-Setup-x64.exe`](https://github.com/HM-dev3/Velox/releases/latest/download/Velox-Setup-x64.exe) | Windows 10 / 11 x64 installer (Start Menu, optional `.torrent` / `magnet:` associations). |
 | **Windows** | [`Velox-Windows-x64-Portable.zip`](https://github.com/HM-dev3/Velox/releases/latest/download/Velox-Windows-x64-Portable.zip) | Portable build — extract and run `velox.exe`, no installation required. |
 | **All** | [`SHA256SUMS.txt`](https://github.com/HM-dev3/Velox/releases/latest/download/SHA256SUMS.txt) | SHA-256 checksums for every artifact above. |
@@ -41,7 +41,7 @@
 **Verify a download (PowerShell):**
 
 ```powershell
-Get-FileHash .\Velox-v1.0.2-universal.apk -Algorithm SHA256
+Get-FileHash .\Velox-v1.0.3-universal.apk -Algorithm SHA256
 ```
 
 > The desktop build also ships with a signed integrity seal (`integrity.json` + `integrity.sig`) that Velox verifies at launch.

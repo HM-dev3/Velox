@@ -1,13 +1,13 @@
 {
-  "android_download_url": "https://github.com/HM-dev3/velox/releases/latest/download/Velox-v1.0.2-universal.apk",
+  "android_download_url": "https://github.com/HM-dev3/velox/releases/latest/download/Velox-v1.0.3-universal.apk",
   "app": "velox",
-  "deadline_utc": "2027-01-23T08:55:38Z",
+  "deadline_utc": "2027-01-23T16:49:02Z",
   "grace_days": 30,
-  "latest_build": 11703,
-  "latest_version": "1.0.2",
-  "notes_en": "Velox 1.0.2: faster link extraction, improved built-in browser and stream sniffer, faster startup and stability fixes.",
-  "notes_fa_af": "ولوس 1.0.2: بهبود سرعت استخراج لینک‌ها، مرورگر داخلی و تشخیص رسانه، راه‌اندازی سریع‌تر و رفع مشکلات پایداری.",
+  "latest_build": 11704,
+  "latest_version": "1.0.3",
+  "notes_en": "Velox 1.0.3: smarter link extraction for embedded players and HLS streams, automatic metadata refresh before downloads, and stability fixes.",
+  "notes_fa_af": "ولوس 1.0.3: استخراج هوشمندتر لینک‌ها از پلیرهای توکار و جریان‌های HLS، تازه‌سازی خودکار معلومات پیش از دانلود و رفع مشکلات پایداری.",
   "release_page_url": "https://github.com/HM-dev3/velox/releases/latest",
-  "release_utc": "2026-12-24T08:55:38Z",
+  "release_utc": "2026-12-24T16:49:02Z",
   "windows_download_url": "https://github.com/HM-dev3/velox/releases/latest/download/Velox-Setup-x64.exe"
 }
