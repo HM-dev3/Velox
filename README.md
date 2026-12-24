@@ -116,6 +116,7 @@ Velox is free, ad-free, and built independently. If it saves you time or you sim
 
 <p align="center">
   <a href="https://github.com/HM-dev3">GitHub</a> ·
+  <a href="https://www.youtube.com/@Hasib_on">YouTube</a> ·
   <a href="https://www.instagram.com/hasib_on_/">Instagram</a> ·
   <a href="https://x.com/hasib_on">X</a> ·
   <a href="https://www.tiktok.com/@hasib_on">TikTok</a> ·
