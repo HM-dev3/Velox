@@ -29,9 +29,9 @@
 
 | Platform | File | Notes |
 |---|---|---|
-| **Android** | [`Velox-v1.0.4-universal.apk`](https://github.com/HM-dev3/Velox/releases/latest/download/Velox-v1.0.4-universal.apk) | **Recommended.** One APK for every Android 7.0+ device (ARM64 + ARMv7). |
-| **Android** | [`Velox-v1.0.4-arm64-v8a.apk`](https://github.com/HM-dev3/Velox/releases/latest/download/Velox-v1.0.4-arm64-v8a.apk) | 64-bit ARM devices (smaller download). |
-| **Android** | [`Velox-v1.0.4-armeabi-v7a.apk`](https://github.com/HM-dev3/Velox/releases/latest/download/Velox-v1.0.4-armeabi-v7a.apk) | 32-bit ARM devices. |
+| **Android** | [`Velox-v1.0.5-universal.apk`](https://github.com/HM-dev3/Velox/releases/latest/download/Velox-v1.0.5-universal.apk) | **Recommended.** One APK for every Android 7.0+ device (ARM64 + ARMv7). |
+| **Android** | [`Velox-v1.0.5-arm64-v8a.apk`](https://github.com/HM-dev3/Velox/releases/latest/download/Velox-v1.0.5-arm64-v8a.apk) | 64-bit ARM devices (smaller download). |
+| **Android** | [`Velox-v1.0.5-armeabi-v7a.apk`](https://github.com/HM-dev3/Velox/releases/latest/download/Velox-v1.0.5-armeabi-v7a.apk) | 32-bit ARM devices. |
 | **Windows** | [`Velox-Setup-x64.exe`](https://github.com/HM-dev3/Velox/releases/latest/download/Velox-Setup-x64.exe) | Windows 10 / 11 x64 installer (Start Menu, optional `.torrent` / `magnet:` associations). |
 | **Windows** | [`Velox-Windows-x64-Portable.zip`](https://github.com/HM-dev3/Velox/releases/latest/download/Velox-Windows-x64-Portable.zip) | Portable build — extract and run `velox.exe`, no installation required. |
 | **All** | [`SHA256SUMS.txt`](https://github.com/HM-dev3/Velox/releases/latest/download/SHA256SUMS.txt) | SHA-256 checksums for every artifact above. |
@@ -41,7 +41,7 @@
 **Verify a download (PowerShell):**
 
 ```powershell
-Get-FileHash .\Velox-v1.0.4-universal.apk -Algorithm SHA256
+Get-FileHash .\Velox-v1.0.5-universal.apk -Algorithm SHA256
 ```
 
 > The desktop build also ships with a signed integrity seal (`integrity.json` + `integrity.sig`) that Velox verifies at launch.
@@ -77,6 +77,7 @@ All screenshots below are captured from the live app.
 
 - **One-tap downloads** — paste any link, tap download. YouTube, Instagram, TikTok, movies, real torrents, any website.
 - **Full quality, instant** — up to 1280p / 4K where available, real-time progress from the first byte with tabular percentage, bytes, speed, and ETA.
+- **Every quality & Universal MP4** — ready-to-share H.264/AAC MP4 for Gemini, Messenger and other apps, lower Full HD / HD / Data Saver tiers for social links, and clip-only downloads that fetch just the range you cut.
 - **Built-in browser &amp; stream sniffer** — open private or login-required links with the encrypted Cookie Vault; Velox detects every media stream on the page and offers one-tap download.
 - **Local FFmpeg Studio** — send-ready compression to a target size (Discord 10 MB, WhatsApp 16 MB, Telegram 50 MB, custom), MP3 320k / M4A audio extraction, EBU R128 loudness normalization, dead-air trimming, fast lossless trim, and animated GIF export — all on-device, no uploads.
 - **Offline pro player &amp; library** — SQLite-backed library with search, folders, pinning, and batch actions. Media3 ExoPlayer on Android, media_kit on Windows, with variable playback speed and a full-bleed cinema player.
@@ -84,7 +85,7 @@ All screenshots below are captured from the live app.
 - **Wi-Fi Drop** — a built-in Rust HTTP server with token auth and QR pairing to beam files phone ⇄ PC over local Wi-Fi, no cable or cloud.
 - **Commute Autopilot** — scheduled playlist &amp; RSS monitoring that automatically queues new uploads while you charge on Wi-Fi.
 - **Storage Guard** — smart auto-eviction rules that keep your library within your storage cap.
-- **Nothing OS × Pixel Monochrome design** — Pure OLED Black and Warm Pearl Light themes, Liquid Glass surfaces, tabular typography, English &amp; Afghan Dari (RTL).
+- **Liquid Optics monochrome design** — Pure OLED Black and Warm Pearl Light themes with liquid-glass buttons, dock, toggles, sliders and an etched-glass backdrop, tabular typography, English &amp; Afghan Dari (RTL).
 
 ---
 
